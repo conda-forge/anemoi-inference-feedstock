@@ -1,4 +1,4 @@
-{% set version = "0.14.3" %}
+{% set version = "0.14.4" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/anemoi-inference/anemoi_inference-{{ version }}.tar.gz
-  sha256: 4b4465cd66a09dbfed860a7003eab51f79e30122056276bc75a5c03d51441639
+  sha256: c6a47d45dffec775cd8860db4fdd42b5c21570285d9c0ff0d35ce6805da9dccf
 
 build:
   entry_points:
